@@ -182,6 +182,10 @@ class ArcaeaGame(Game):
         return "Crimson Solace" in self.dlc_owned
 
     @property
+    def has_dlc_Arknights(self) -> bool:
+        return "Arknights" in self.dlc_owned
+    
+    @property
     def has_dlc_Diverse_System(self) -> bool:
         return "Diverse System" in self.dlc_owned
 
@@ -367,6 +371,7 @@ class ArcaeaGame(Game):
             "Nhelv",
             "SUPERNOVA",
             "Trap Crow",
+            "Regenegade",
         ]
 
     @functools.cached_property
@@ -654,6 +659,20 @@ class ArcaeaGame(Game):
             "GLORY : ROAD",
         ]
 
+    @functools.cached_property
+    def songs_pack_Arknights(self) -> List[str]:
+        return [
+            "Arrived. (Arknights full japanese song)",
+            "ALIVE",
+            "Fading Sky",
+            "Miss You",
+            "Operation Spectrum Battle Theme",
+            "Radiant",
+            "Radiant",
+            "Somniomancer [null set]",
+            "Speed of Light",
+        ]
+        
     @functools.cached_property
     def songs_pack_Diverse_System(self) -> List[str]:
         return [
@@ -1008,6 +1027,9 @@ class ArcaeaGame(Game):
         if self.has_dlc_Crimson_Solace:
             songs.extend(self.songs_pack_Crimson_Solace)
 
+        
+        if self.has_dlc_Arknights:
+            songs.extend(self.songs_pack_Arknights)
         if self.has_dlc_Diverse_System:
             songs.extend(self.songs_pack_Diverse_System)
         if self.has_dlc_MEGAREX:
@@ -1122,6 +1144,7 @@ class ArcaeaPacksOwned(OptionSet):
         "Shared Time",
         "Ambivalent Vision",
         "Crimson Solace",
+        "Arknights",
         "Diverse System",
         "MEGAREX",
         "DJMAX",
