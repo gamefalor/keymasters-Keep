@@ -143,8 +143,11 @@ class WhiteKnuckleAreasEnabled(OptionSet):
     - Endless Pipeworks
     - Endless Habitation
     - Endless Abyss
+    - Endless Nest
+    - Endless Core
     - Endless Underworks
-    - Endless Substructure
+    - Endless SB17
+    - Endless SB03
     - Endless Superstructure
     """
 
@@ -157,8 +160,10 @@ class WhiteKnuckleAreasEnabled(OptionSet):
         "Endless Habitation",
         "Endless Abyss",
         "Endless Nest",
+        "Endless Core",
         "Endless Underworks",
-        "Endless Substructure",
+        "Endless SB17",
+        "Endless SB03",
         "Endless Superstructure",
         ]
     default = valid_keys
